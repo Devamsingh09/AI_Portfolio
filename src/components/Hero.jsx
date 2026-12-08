@@ -63,7 +63,7 @@ export default function Hero() {
           <div className={styles.photoInner}>
             <img src={photo} alt="Devam Singh" className={styles.photo} />
           </div>
-          <div className={`${styles.badge} ${styles.b1}`}>🤖 LangGraph Expert</div>
+          <div className={`${styles.badge} ${styles.b1}`}>🤖 LangGraph · Agentic AI</div>
           <div className={`${styles.badge} ${styles.b2}`}>🎓 IIIT Ranchi · 2026</div>
           <div className={`${styles.badge} ${styles.b3}`}>⚡ Top 3% JEE Mains</div>
         </div>

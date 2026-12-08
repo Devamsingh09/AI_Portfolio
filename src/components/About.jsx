@@ -65,7 +65,7 @@ export default function About() {
               label: "National Ranking",
               value: "Top 3% — JEE Mains",
               sub: "Rank 5 · UPJEECUP State Diploma Exam",
-              badge: "🏆 National Topper",
+              badge: "🏆 Top 3% Nationally",
               delay: 0.4,
             },
           ].map((c) => (

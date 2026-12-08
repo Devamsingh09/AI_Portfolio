@@ -24,7 +24,7 @@ export default function Contact() {
       >
         <p className="section-eyebrow" style={{ justifyContent: "center" }}>Let's Connect</p>
         <h2 className="section-title" style={{ textAlign: "center", marginBottom: "1rem" }}>
-          Got a project <em>in mind?</em>
+          Let's work <em>together</em>
         </h2>
         <p className={styles.tagline}>
           I'm actively looking for <strong>full-time fresher roles</strong> in AI/ML, Generative AI and agentic systems.
