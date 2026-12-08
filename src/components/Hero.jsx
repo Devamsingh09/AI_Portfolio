@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import photo from "../assets/photo.js";
-import resume from "../assets/resume.js";
 import styles from "./Hero.module.css";
 
 const fadeUp = (delay = 0) => ({
@@ -40,8 +39,8 @@ export default function Hero() {
         </h1>
 
         <motion.p className={styles.sub} {...fadeUp(0.6)}>
-          CS Engineering student at <strong>IIIT Ranchi</strong> building intelligent systems —
-          from agentic chatbots to NL-to-SQL pipelines using{" "}
+          AI Engineer Intern at <strong>UltraTech</strong> and CSE graduate of <strong>IIIT Ranchi</strong>,
+          building intelligent systems — from GraphRAG pipelines to agentic chatbots using{" "}
           <strong>LangGraph, Groq, FastAPI</strong> & modern ML stacks.
         </motion.p>
 
@@ -49,8 +48,8 @@ export default function Hero() {
           <a href="#projects" className="btn btn-primary">View My Work →</a>
           <a href="mailto:devamsingh0009@gmail.com" className="btn btn-outline">📩 Get in Touch</a>
           <a
-            href={resume}
-            download="Resume-DevamSingh2022UG3016.pdf"
+            href="/Devam_Singh_Resume.pdf"
+            download="Devam_Singh_Resume.pdf"
             className={styles.resumeBtn}
           >
             ↓ Resume

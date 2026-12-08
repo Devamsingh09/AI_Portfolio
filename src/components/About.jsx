@@ -29,11 +29,11 @@ export default function About() {
       <div className={styles.grid}>
         <FadeIn delay={0.1}>
           <div className={styles.text}>
-            <p>I'm a <strong>Computer Science & Engineering</strong> student at the Indian Institute of Information Technology, Ranchi — graduating in 2026. I specialise in <strong>Generative AI, agentic systems, and machine learning</strong>.</p>
+            <p>I'm a <strong>Computer Science & Engineering</strong> graduate of the Indian Institute of Information Technology, Ranchi (2026), currently working as an <strong>AI Engineer Intern at UltraTech</strong>. I specialise in <strong>Generative AI, agentic systems, and machine learning</strong>.</p>
             <blockquote className={styles.quote}>
               "I build AI that works in the real world, not just in notebooks."
             </blockquote>
-            <p>My work spans <strong>LangGraph orchestration</strong>, RAG pipelines, full-stack deployment with Docker & FastAPI, and classical ML — taking ideas end-to-end from research to production.</p>
+            <p>My work spans <strong>LangGraph orchestration</strong>, RAG and GraphRAG pipelines, multi-agent systems, full-stack deployment with Docker & FastAPI, and classical ML — taking ideas end-to-end from research to production.</p>
             <p>Outside of building, I enjoy exploring new LLM architectures, contributing to open-source, and pushing the boundaries of what small teams can ship with modern AI tooling.</p>
           </div>
         </FadeIn>
@@ -44,7 +44,7 @@ export default function About() {
               label: "Education",
               value: "BTech — Computer Science & Engineering",
               sub: "Indian Institute of Information Technology, Ranchi",
-              badge: "🎓 CGPA: 7.5 / 10 · 2022 – 2026",
+              badge: "🎓 CGPA: 7.76 / 10 · 2022 – 2026",
               delay: 0.1,
             },
             {

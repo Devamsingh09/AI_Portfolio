@@ -1,12 +1,11 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import resume from "../assets/resume.js";
 import styles from "./Contact.module.css";
 
 const contactLinks = [
   { icon: "✉️", label: "Email", value: "devamsingh0009@gmail.com", href: "mailto:devamsingh0009@gmail.com" },
   { icon: "📞", label: "Phone", value: "+91 8707808583", href: "tel:+918707808583" },
-  { icon: "💼", label: "LinkedIn", value: "linkedin.com/in/devamsingh", href: "https://linkedin.com/in/devamsingh" },
+  { icon: "💼", label: "LinkedIn", value: "linkedin.com/in/devam-singh-248025265", href: "https://www.linkedin.com/in/devam-singh-248025265/" },
   { icon: "🐙", label: "GitHub", value: "github.com/Devamsingh09", href: "https://github.com/Devamsingh09" },
 ];
 
@@ -28,7 +27,7 @@ export default function Contact() {
           Got a project <em>in mind?</em>
         </h2>
         <p className={styles.tagline}>
-          I'm actively looking for <strong>internships, full-time roles, and freelance projects</strong> in AI/ML.
+          I'm actively looking for <strong>full-time fresher roles</strong> in AI/ML, Generative AI and agentic systems.
           Let's build something remarkable.
         </p>
 
@@ -64,8 +63,8 @@ export default function Contact() {
         </motion.a>
 
         <motion.a
-          href={resume}
-          download="Resume-DevamSingh2022UG3016.pdf"
+          href="/Devam_Singh_Resume.pdf"
+          download="Devam_Singh_Resume.pdf"
           className={styles.resumeBtn}
           initial={{ opacity: 0, y: 16 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}

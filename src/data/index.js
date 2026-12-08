@@ -2,6 +2,26 @@ export const projects = [
   {
     id: 1,
     number: "01 / 03",
+    title: "Synapse AI — Agentic Chatbot",
+    date: "December 2025",
+    description:
+      "A full-stack agentic chatbot built on LangGraph, with 10 tools, a bounded self-evaluation loop, real-time token streaming, persistent memory and secure authentication.",
+    highlights: [
+      "LangGraph agent with 10 tools including web search, RAG, weather and stock prices",
+      "SQLite checkpoint memory with rolling summarization; SSE token streaming with stop generation",
+      "Bounded self-evaluation loop checks whether tool evidence is sufficient before answering, with hard limits on evaluations and tool calls",
+      "Web search ranking pipeline with semantic + keyword scoring, de-duplication and freshness-based caching",
+      "Authentication with bcrypt, JWT cookies & email OTP; voice chat and PDF, DOCX & image uploads",
+      "Backend covered by 100+ pytest tests; React.js frontend on Vercel, Dockerized backend on Hugging Face Spaces",
+    ],
+    tech: ["Python", "FastAPI", "LangGraph", "Groq", "gpt-oss-120b / 20b", "Qwen", "FAISS", "SQLite", "React.js", "Docker"],
+    github: "https://github.com/Devamsingh09/SynapseAI",
+    demo: "https://synapse-ai-orcin.vercel.app/",
+    hasDemo: true,
+  },
+  {
+    id: 2,
+    number: "02 / 03",
     title: "AI Powered SQL-Agent",
     date: "February 2026",
     description:
@@ -14,25 +34,7 @@ export const projects = [
     ],
     tech: ["Python", "LangGraph", "Groq Llama 3.3-70B", "FastAPI", "Streamlit", "SQLite", "Docker", "Render"],
     github: "https://github.com/Devamsingh09/sql_agent",
-    demo: "https://da-agent.streamlit.app/",
-    hasDemo: true,
-  },
-  {
-    id: 2,
-    number: "02 / 03",
-    title: "Synapse AI — Agentic Chatbot",
-    date: "December 2025",
-    description:
-      "A full-stack agentic chatbot with LangGraph orchestration supporting multi-tool calling, real-time token streaming, voice input, and multi-thread conversation management.",
-    highlights: [
-      "Tool calling: web search, RAG, stock price, calculator, datetime — all in one agent",
-      "Real-time token streaming via Server-Sent Events (SSE) in FastAPI",
-      "Short-term memory via SQLite checkpointing; multi-thread conversation management",
-      "React.js frontend with voice input & markdown rendering; deployed on Vercel + HuggingFace Spaces",
-    ],
-    tech: ["LangGraph", "LangChain", "Groq Llama 3.3-70B", "FastAPI", "React.js", "SSE", "SQLite", "HuggingFace"],
-    github: "https://github.com/Devamsingh09/SynapseAI",
-    demo: "https://synapse-ai-orcin.vercel.app/",
+    demo: "https://aisqlagent.streamlit.app/",
     hasDemo: true,
   },
   {
@@ -47,7 +49,7 @@ export const projects = [
       "Achieved 89% accuracy and 88% F1-score, outperforming TF-IDF + Logistic Regression baselines",
       "Deployed as an interactive Streamlit app with real-time inference",
     ],
-    tech: ["Python", "Scikit-learn", "NLP", "LSTM", "TensorFlow", "Streamlit"],
+    tech: ["Python", "TensorFlow", "Keras", "LSTM", "NLP", "Streamlit"],
     github: "https://github.com/Devamsingh09/Sentiment_Analysis_App",
     demo: null,
     hasDemo: false,
@@ -61,48 +63,51 @@ export const skills = [
     tags: ["Python", "C++", "SQL"],
   },
   {
+    icon: "🤖",
+    title: "Agentic AI",
+    tags: ["LangGraph", "LangChain", "ReAct Agents", "Multi-Agent Systems", "Supervisor-based Agents", "Collaborative Agents"],
+  },
+  {
     icon: "🧠",
     title: "Generative AI",
-    tags: ["LangChain", "LangGraph", "RAG", "ChromaDB", "OpenAI API", "Groq"],
+    tags: ["RAG", "GraphRAG", "Neo4j", "ChromaDB", "FAISS", "OpenAI APIs", "Groq", "LLM APIs"],
   },
   {
     icon: "⚙️",
     title: "ML / Deep Learning",
-    tags: ["Scikit-learn", "TensorFlow", "Keras", "NumPy", "Pandas", "LSTM"],
+    tags: ["Scikit-learn", "TensorFlow", "Keras", "NumPy", "Pandas", "Neural Networks", "LSTM"],
   },
   {
     icon: "🚀",
-    title: "Backend & DevOps",
-    tags: ["FastAPI", "Docker", "Git", "Streamlit", "Render"],
-  },
-  {
-    icon: "📊",
-    title: "Data & Visualization",
-    tags: ["Matplotlib", "Seaborn", "Pandas Profiling", "ydata-profiling"],
+    title: "Backend & Tools",
+    tags: ["FastAPI", "Pydantic", "LangSmith", "Docker", "Git", "Streamlit", "Jupyter", "Google Colab", "VS Code"],
   },
   {
     icon: "🔬",
-    title: "ML Expertise",
-    tags: ["Regression", "Classification", "Clustering", "NLP", "Feature Engineering", "Hyperparameter Tuning"],
+    title: "ML Expertise & Visualization",
+    tags: ["Regression", "Classification", "Clustering", "NLP", "Hyperparameter Tuning", "Matplotlib", "Seaborn", "Pandas Profiling"],
   },
 ];
 
 export const experience = [
   {
-    role: "Gen AI Developer Intern",
-    company: "Wiingy",
-    period: "Apr 2026 — Present",
+    role: "AI Engineer Intern",
+    company: "UltraTech",
+    period: "Aug 2026 — Present",
     points: [
-      "Working on Wiingy's agentic RAG based search engine",
-      "Building GenAI workflows using LangChain, LangGraph, and LLM APIs",
+      "Implemented targeted GraphRAG updates for a 97K-node Neo4j knowledge graph, replacing 8-hour full rebuilds with re-indexing that completed in under 25 minutes, about 95% faster",
+      "Optimized re-indexing with content-hash diffing to re-embed only changed documents (a 3-sensor edit touched just 9 of 189K), with an embedding cache, manager approval and rollback",
+      "Engineered a LangGraph Root Cause Analyst agent with Pydantic-validated outputs, traced and debugged with LangSmith",
+      "Automated RCA reporting end to end: generated PDF reports with auto-adjusted, auto-aligned content in under 8 seconds and delivered them through email automation",
     ],
   },
   {
-    role: "AI/ML Engineer Intern",
-    company: "Stremly",
-    period: "Mar 2026 — Apr 2026",
+    role: "Gen AI Developer Intern",
+    company: "Wiingy",
+    period: "Apr 2026 — Jun 2026",
     points: [
-      "Contributed in Stremly NOX product for automation of business tasks using frameworks like Temporal and MCP servers",
+      "Developed an agentic RAG-based tutor discovery application for 4,500+ tutors worldwide across 350 subjects, enabling intelligent matching and retrieval",
+      "Evaluated retrieval and agent performance across 200+ human-validated test cases and cut average query response time by 44%, from 18s to 10s",
     ],
   },
   {
@@ -110,9 +115,8 @@ export const experience = [
     company: "Prashnottar",
     period: "Jun 2025 — Aug 2025",
     points: [
-      "Performed student clustering using unsupervised learning (K-Means, DBSCAN) to group students by learning patterns",
-      "Classified students into performance-based categories, revealing actionable insights to improve academic outcomes",
-      "Visualized patterns with Matplotlib & Seaborn, enabling data-driven decisions for curriculum optimization",
+      "Applied K-Means and DBSCAN to 12 behavioral and academic features, grouping students into 6 performance-based clusters",
+      "Visualized cluster patterns with Matplotlib & Seaborn to guide targeted academic interventions and curriculum changes",
     ],
   },
 ];
@@ -142,8 +146,8 @@ export const certifications = [
 ];
 
 export const tickerItems = [
-  "Python", "LangGraph", "Generative AI", "FastAPI", "LangChain",
-  "Groq Llama 3.3", "Docker", "RAG Pipeline", "TensorFlow", "Streamlit",
-  "React.js", "ChromaDB", "Deep Learning", "NLP", "Data Science",
-  "Machine Learning", "IIIT Ranchi", "Available for Hire",
+  "Python", "LangGraph", "Generative AI", "GraphRAG", "FastAPI", "LangChain",
+  "Multi-Agent Systems", "Neo4j", "Groq", "LangSmith", "Docker", "RAG Pipeline",
+  "Pydantic", "TensorFlow", "Streamlit", "React.js", "ChromaDB", "FAISS",
+  "Deep Learning", "NLP", "Machine Learning", "IIIT Ranchi", "Available for Hire",
 ];
