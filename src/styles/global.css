@@ -32,3 +32,65 @@ body {
 ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
 a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
+
+/* ── Shared section layout (same side padding as Hero & Footer) ── */
+.section {
+  position: relative;
+  padding: clamp(5rem, 10vw, 7.5rem) clamp(1.5rem, 6vw, 6rem);
+  scroll-margin-top: var(--nav-h);
+}
+.section-alt {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.section-eyebrow {
+  display: flex; align-items: center; gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem; color: var(--accent);
+  letter-spacing: 0.14em; text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.section-eyebrow::before {
+  content: ''; width: 28px; height: 1px; background: var(--accent);
+}
+.section-title {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.section-title em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Buttons (same size as the Resume button) ── */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 600; font-size: 0.9rem;
+  font-family: var(--font-display);
+  border: 1.5px solid transparent;
+  transition: all 0.25s cubic-bezier(0.22,1,0.36,1);
+}
+.btn-primary { background: var(--accent); color: #000; border-color: var(--accent); }
+.btn-primary:hover {
+  background: #a7f3d0; border-color: #a7f3d0;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(110,231,183,0.25);
+}
+.btn-outline { background: transparent; color: var(--text); border-color: var(--border-bright); }
+.btn-outline:hover {
+  border-color: var(--text);
+  background: rgba(255,255,255,0.05);
+  transform: translateY(-2px);
+}

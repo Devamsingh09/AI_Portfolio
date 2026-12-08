@@ -32,7 +32,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.2 + i * 0.13, ease: [0.22, 1, 0.36, 1] }}
             >
               {word}
-              {i < 1 && " "}
+              {i < 1 && "\u00A0"}
               {i === 1 && <br />}
             </motion.span>
           ))}
